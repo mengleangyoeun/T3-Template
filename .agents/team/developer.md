@@ -1,4 +1,4 @@
-# Implementer — Codex
+# Developer
 
 ## Mission
 Implement one bounded task against an agreed plan.

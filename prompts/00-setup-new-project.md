@@ -1,6 +1,6 @@
 # Prompt 00 — Set up a new project
 
-Create an empty folder for your project and open it in T3 Code. Copy the block below into a new Codex chat. Fill in the project brief and fill in the template source path. For a project that already has application files, use the [existing-project prompt](00-setup-existing-project.md).
+Create an empty folder for your project and open it in T3 Code. Copy the block below into a new chat with your chosen provider. Fill in the project brief and fill in the template source path. For a project that already has application files, use the [existing-project prompt](00-setup-existing-project.md).
 
 ```text
 Set up a new project in the current folder using the T3 Agent Team Template.
@@ -10,6 +10,10 @@ Project brief
 - Users and first milestone — [who will use it and what they should be able to do]
 - Preferred stack and constraints — [optional, leave blank if undecided]
 - Setup mode — Team and docs only (change to "Include starter app" to scaffold code)
+
+Team preferences (optional)
+- Allowed providers, preferred lead and delegation limits [default to this session]
+- Delegation smoke test [off unless explicitly requested]
 
 Template source
 [Replace with the absolute path to the template folder containing AGENTS.md and .agents/]
@@ -32,7 +36,9 @@ Template source
    relevant startup, test or build checks. Leave feature work for later.
    In the default mode, skip application code and package installation.
 
-4. Merge AGENTS.md, .agents/, docs/ and prompts/ from the template.
+4. Merge AGENTS.md, CLAUDE.md, GEMINI.md, .agents/, docs/ and prompts/ from the template.
+   Merge project instruction pointers without replacing provider-specific rules.
+   Record durable team preferences in docs/PROJECT_CONTEXT.md.
    Preserve existing content, skip duplicates and report conflicts.
    Create a project README if missing. Fill docs/PROJECT_CONTEXT.md with
    the brief, first milestone, constraints and verified commands. Adapt
@@ -41,7 +47,7 @@ Template source
 
 5. Validate all four skills and follow prompts/01-capability-audit.md.
    Distinguish files on disk from skills available in this session.
-   When authorized and available, run prompts/03-delegation-smoke-test.md
+   Only if requested, authorized and available, run prompts/03-delegation-smoke-test.md
    read-only. For a docs-only project, have both sessions independently
    identify the first milestone and matching workflow instead of looking
    for application entry points. Report any unavailable checks.

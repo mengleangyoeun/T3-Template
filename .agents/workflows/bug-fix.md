@@ -9,3 +9,6 @@
 7. Run targeted and relevant regression checks.
 8. Request independent review for risky or cross-cutting changes.
 9. Report root cause, fix, evidence, and remaining uncertainty.
+
+
+If an independent reviewer is unavailable, label any self-review and keep required independent review pending.

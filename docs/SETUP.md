@@ -4,7 +4,7 @@
 
 ## What you need
 
-Use T3 Code with a connected coding provider that can read the target workspace. The examples use Codex as lead. Antigravity is optional. A single session can plan, edit, test and self-review. Independent review needs a separate session with access to the same changes.
+Open T3 Code with any coding provider that can read your workspace. For guided installation the session also needs permission to edit the target. Choose a [provider entry point](PROVIDERS.md). One session is enough to begin.
 
 You can use a ZIP download without Git. Git is useful for inspecting changes and required for the worktree workflow. The template itself needs no build step. The target application may have its own runtime, dependencies and test tools.
 
@@ -41,6 +41,7 @@ Inspect existing instructions and local changes first. Merge these paths into th
 | Source | Target action |
 | --- | --- |
 | `AGENTS.md` | Merge relevant guidance with existing instructions. |
+| `CLAUDE.md` and `GEMINI.md` | Merge the pointers to the shared rules. Preserve existing client-specific instructions. |
 | `.agents/` | Include all roles, workflows and skills. Compare conflicting skill names before replacing anything. |
 | `docs/` | Populate the project context. Keep existing application architecture and decisions intact. Put team guidance in separate files if names collide and adjust links. |
 | `prompts/` | Copy reusable prompts and preserve custom prompts. |
@@ -68,6 +69,10 @@ Review the Codex preferences in `global/codex/AGENTS.md` and Antigravity prefere
 | No second provider is available | Continue solo or supply a manual review brief to an authorized independent session. Record review as pending until it returns. |
 | New project has no tests yet | Verify the documented milestone and workflow. Keep build and test commands unverified until there is runnable code. |
 | A template file conflicts with project rules | Keep the project's file, compare the differences and merge only compatible instructions. |
+
+## Migrating from provider-specific roles
+
+Merge the new shared instructions and both provider pointers. Copy the new orchestration and provider folders. Compare your old team files with the five roles in [team architecture](ARCHITECTURE.md). Transfer custom constraints to the matching roles, update local references and check for stale provider preferences in global instructions. Retire superseded files only after confirming nothing still links to them.
 
 ## Updating a project
 

@@ -2,17 +2,13 @@
 
 Add newest decisions at the top.
 
-## ADR-001 — Codex-led coordination
-- Status: Default
-- Decision: Codex coordinates decomposition, implementation, integration, and delivery evidence.
-- Reason: Keep one accountable integration owner.
-- Trade-off: Antigravity findings require explicit handoff.
+## ADR-001 - Capability-based coordination
 
-## ADR-002 — Antigravity as independent architect/reviewer
-- Status: Default
-- Decision: Antigravity researches architecture and performs read-only review where available.
-- Reason: Independent analysis can challenge implementation assumptions.
-- Trade-off: Context may need to be transferred manually.
+The active session leads by default. Choose roles by verified access, project policy and task requirements. Keep provider preferences in project context and reassess availability each session.
+
+## ADR-002 - Independent review
+
+A different session that did not author the change can review it even when both sessions use the same provider. Record self-review separately. Required independent review remains pending until evidence returns.
 
 ## ADR-003 — Lifecycle workflow
 - Status: Default

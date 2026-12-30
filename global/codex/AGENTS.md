@@ -5,7 +5,7 @@
 - Prefer the smallest correct change; avoid unrelated refactoring.
 - Use T3 Code orchestration only when its capabilities are confirmed in the current session.
 - Do not claim to have spawned or consulted another agent unless the tool confirms it.
-- Prefer Codex for implementation and integration; use Antigravity for independent research/review when available.
+- Follow the project role assignment and provider restrictions. Use a separate authorized session for independent review.
 - Delegate only tasks with clear boundaries and acceptance criteria.
 - Use isolated worktrees for concurrent editing when supported; never allow overlapping file ownership.
 - Preserve user changes and inspect Git status before editing.

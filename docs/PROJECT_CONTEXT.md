@@ -41,3 +41,12 @@ Fill in for each repository. Do not invent missing facts.
 
 ## Risks and open questions
 -
+
+
+## Team preferences (optional)
+
+Blank fields impose no provider preference. Session permissions still apply.
+- Permitted providers and data-sharing restrictions:
+- Preferred coordinator or required provider for a role:
+- Delegation limits, cost constraints and manual handoff preferences:
+- Changes requiring an independent reviewer:

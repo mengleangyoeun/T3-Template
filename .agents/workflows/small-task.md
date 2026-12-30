@@ -1,6 +1,6 @@
 # Workflow: Small Task (Single Agent)
 
-Use one Codex session when the change is narrow and coordination overhead exceeds the benefit.
+Use one capable session when the change is narrow and coordination overhead exceeds the benefit.
 
 1. Inspect project instructions, relevant code, tests, and Git status.
 2. State the minimal intended change and acceptance criteria.

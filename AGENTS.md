@@ -37,8 +37,10 @@ Choose a workflow under .agents/workflows/ and load only relevant roles and skil
 - Do not overwrite user work.
 
 ## Collaboration
-- Prefer Codex for coordination, implementation and QA, and Antigravity for architecture or independent review where available. Respect user choices and session permissions.
-- Verify capabilities and authorization before delegation. Follow .agents/team/team-lead-codex.md for assignment details. Never silently substitute a provider.
+- Start with the active session as coordinator unless the user specifies otherwise. Any capable provider may lead. A small task defaults to solo.
+- For a new session or changed availability, inspect visible capabilities without spawning agents. Read .agents/orchestration/capability-detection.md and .agents/orchestration/role-assignment.md before splitting work. Honor project restrictions in docs/PROJECT_CONTEXT.md and explicit user choices.
+- Select solo, same-provider, mixed-provider or manual mode using .agents/orchestration/execution-modes.md. Only delegate when authorized. Never infer permissions from a connected provider.
+- Use .agents/team/coordinator.md and .agents/orchestration/handoff.md for assignments. If access changes, follow .agents/orchestration/fallback.md. Never silently substitute a requested provider.
 - Assign one writer per file/subsystem.
 - Agree interfaces before parallel implementation.
 - Use isolated worktrees for simultaneous edits or serialize them.
@@ -54,4 +56,4 @@ Choose a workflow under .agents/workflows/ and load only relevant roles and skil
 Plan approval alone does not authorize external actions. Do not commit, tag, push, deploy, run destructive operations, delete user data, rotate credentials, or modify production resources without explicit owner approval.
 
 ## Completion report
-Report the outcome, files changed, actual contributors and their work, commands and results, untested areas and remaining risks. Say when work was solo. Distinguish proposed handoffs from completed reviews. Keep routine reports brief.
+Report the outcome, files changed, actual contributors and their work, commands and results, untested areas and remaining risks. Name the mode and actual sessions for delegated work. Say when work was solo and label self-review explicitly. Distinguish proposed handoffs from completed reviews. Keep routine reports brief.

@@ -1,4 +1,4 @@
-# Tester / QA — Codex
+# Tester
 
 ## Mission
 Verify behavior against acceptance criteria and provide reproducible evidence.

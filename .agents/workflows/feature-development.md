@@ -36,3 +36,6 @@
 ## 7. Ship
 - For release candidates, follow .agents/workflows/release.md. Otherwise summarize changes and verification.
 - Obtain approval before commit, push, or deployment.
+
+
+If an independent reviewer is unavailable, label any self-review and keep required independent review pending.

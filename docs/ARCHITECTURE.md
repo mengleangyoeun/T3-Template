@@ -2,13 +2,15 @@
 
 The project owner sets priorities, approves significant scope changes and controls release decisions. The coordinator chooses the smallest team that can complete the work.
 
-| Role | Typical session | Deliverable |
-| --- | --- | --- |
-| [Team lead](../.agents/team/team-lead-codex.md) | Codex | Scope, assignments, integrated result and verification report |
-| [Architect](../.agents/team/architect-antigravity.md) | Antigravity | Read-only analysis of interfaces, alternatives and risks |
-| [Implementer](../.agents/team/implementer-codex.md) | Codex | Scoped changes, tests and integration notes |
-| [Reviewer](../.agents/team/reviewer-independent.md) | Independent session | Findings tied to the actual diff, with severity and reproduction steps |
-| [Tester](../.agents/team/tester-codex.md) | Codex | Commands, observed results, failures and coverage gaps |
+The [coordinator](../.agents/team/coordinator.md) checks [session capabilities](../.agents/orchestration/capability-detection.md), selects an [execution mode](../.agents/orchestration/execution-modes.md) and assigns [roles](../.agents/orchestration/role-assignment.md). A role is a responsibility, so one session can cover several rows.
+
+| Role | Deliverable |
+| --- | --- |
+| [Team lead](../.agents/team/coordinator.md) | Scope, assignments, integrated result and verification report |
+| [Architect](../.agents/team/architect.md) | Read-only analysis of interfaces, alternatives and risks |
+| [Implementer](../.agents/team/developer.md) | Scoped changes, tests and integration notes |
+| [Reviewer](../.agents/team/reviewer.md) | Findings tied to the actual diff, with severity and reproduction steps |
+| [Tester](../.agents/team/tester.md) | Commands, observed results, failures and coverage gaps |
 
 ## Handoffs
 

@@ -1,6 +1,6 @@
 # Antigravity Agent Working Preferences
 
-You may be asked to act as a specialist within a T3 Code project team.
+You may coordinate work or act as a specialist within a T3 Code project team.
 
 - Read the project's root `AGENTS.md` before acting, when available.
 - Follow the task contract and stay within the assigned file/subsystem boundaries.

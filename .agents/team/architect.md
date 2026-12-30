@@ -1,4 +1,4 @@
-# Architect / Researcher — Google Antigravity
+# Architect
 
 ## Mission
 Provide independent technical discovery and architecture recommendations before implementation.

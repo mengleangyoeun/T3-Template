@@ -1,6 +1,6 @@
 # T3 Agent Team Template
 
-A reusable set of project instructions, workflows and prompts for T3 Code. Use one Codex session for everyday changes. Bring in a second session for architecture research, independent review or testing when the task warrants it.
+Run a project with **one coding assistant or a team**. Start with Codex, Claude, Gemini or another capable session in T3 Code. The active session can lead, write code and check its work. Add another session only when it can do something useful, such as independently reviewing a risky change.
 
 The template works with Markdown files. It has no package dependencies and does not install providers, launch agents or change global settings.
 
@@ -15,7 +15,7 @@ Keep this folder as your master copy. Open a **separate target folder** in T3 Co
 | Empty folder | [Set up a new project](prompts/00-setup-new-project.md) | Records your project brief and installs the team files. Choose *Include starter app* if you also want runnable code. |
 | Existing application | [Set up an existing project](prompts/00-setup-existing-project.md) | Merges team files, discovers project conventions and preserves application code and local changes. |
 
-1. Copy the fenced text from the chosen prompt into a new Codex conversation in the target folder.
+1. Copy the fenced text from the chosen prompt into a conversation with your chosen provider in the target folder.
 2. Replace the source placeholder with the absolute path to this template. For a new project, fill in the brief.
 3. Run the prompt and inspect the changes it reports. Review any skipped files and verify the commands recorded in the project context.
 
@@ -46,7 +46,18 @@ The numbered prompts are independent. Pick one for the task at hand.
 
 ## How the team works
 
-You own product decisions and approvals. Codex coordinates the work, integrates changes and reports evidence. Antigravity can provide an independent perspective when connected and authorized. A role describes a responsibility. Several roles can run in one session, but an independent review needs a separate reviewer.
+You own approvals and decide which providers may receive project data. The coordinator checks capabilities, assigns work and verifies results. The same rules apply if your provider changes tomorrow.
+
+| Available setup | Example assignment |
+| --- | --- |
+| Only Gemini, Claude or Codex, one session | Work solo and label the final check as self-review. |
+| One provider, two independent sessions | Keep one writer and give the other session a read-only review. |
+| Gemini + Claude | Gemini can lead and implement while Claude reviews, or reverse the roles. |
+| Gemini + Codex | Codex can implement while Gemini inspects architecture. |
+| Claude + Codex or all three | Pick one lead and assign only the specialist roles needed. |
+| Separate chats with no routing tool | Use a manual brief and bring the findings back to the lead. |
+
+These examples depend on actual permissions. See [provider setup and fallback examples](docs/PROVIDERS.md) for how to switch modes.
 
 - [Project rules](AGENTS.md) define task size, file ownership, approvals and reporting.
 - [Team architecture](docs/ARCHITECTURE.md) explains the five roles and handoffs.
@@ -57,6 +68,8 @@ You own product decisions and approvals. Codex coordinates the work, integrates 
 
 | Path | Purpose |
 | --- | --- |
+| [.agents/providers/](.agents/providers/) | Starting instructions for each provider |
+| [.agents/orchestration/](.agents/orchestration/) | Capability checks, assignment rules, recovery and handoffs |
 | [.agents/team/](.agents/team/) | Role instructions and expected deliverables |
 | [.agents/workflows/](.agents/workflows/) | Procedures for small tasks, defects, features, reviews and releases |
 | [.agents/skills/](.agents/skills/) | Requirements discovery, incremental implementation, investigation and verification |

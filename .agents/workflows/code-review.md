@@ -8,3 +8,6 @@
 6. Report severity, location, scenario, impact, and recommended fix.
 7. State what was not reviewed and tests not run.
 8. Team lead triages findings and assigns fixes.
+
+
+If an independent reviewer is unavailable, label any self-review and keep required independent review pending.

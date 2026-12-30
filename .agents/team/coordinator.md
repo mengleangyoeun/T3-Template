@@ -1,4 +1,4 @@
-# Team Lead / Orchestrator — Codex
+# Coordinator
 
 ## Mission
 Own task decomposition, coordination, integration, and the final delivery report.

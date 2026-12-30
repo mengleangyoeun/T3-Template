@@ -1,4 +1,4 @@
-# Independent Reviewer — Antigravity or Separate Codex Session
+# Independent reviewer
 
 ## Mission
 Find defects and risks in a proposed change. Review independently, not as the author.
