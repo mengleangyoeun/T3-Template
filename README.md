@@ -112,6 +112,14 @@ These [stopping rules](AGENTS.md#loop-prevention) are instructions for agents. T
 
 Keep credentials, personal paths, production data and private project details out of the master copy. Customize the files in each target repository.
 
+## Credits
+
+Thanks to the authors of three projects for sharing practices reflected in this template.
+
+- **Matt Pocock** — [Skills](https://github.com/mattpocock/skills) shows how to clarify requirements through focused questions and split features into small, end-to-end changes.
+- **Lauren Tan** — [pstack](https://github.com/cursor/plugins/tree/main/pstack) uses task-specific playbooks to guide agents through different kinds of work.
+- **Addy Osmani** — [Agent Skills](https://github.com/addyosmani/agent-skills) connects planning, implementation, verification, review and release in one workflow.
+
 ## Contributing and reuse
 
 See [Contributing](CONTRIBUTING.md) for local validation and pull request guidance. The template is distributed under the [MIT License](LICENSE). Keep the copyright and license notice with copies or substantial portions of the template.
