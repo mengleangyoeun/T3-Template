@@ -47,6 +47,13 @@ Choose a workflow under .agents/workflows/ and load only relevant roles and skil
 - Keep reviewers read-only. Supply the actual diff and relevant new files. Evaluate findings against evidence and rerun affected checks after fixes.
 - If native delegation is unavailable, disclose the limitation and offer explicit handoff prompts.
 
+## Loop prevention
+- Only the coordinator may delegate. Assigned agents must return results or blockers directly to the coordinator and stop. Assigned agents may not spawn agents, pass work to peers or start another review.
+- Finish when the acceptance criteria and required checks are satisfied. Allow at most two review-and-fix cycles per task, including self-review. The initial review is the baseline. Each round of corrections and verification counts as one cycle. Group related findings into one round.
+- Record the cycle count, outstanding findings and latest evidence in each handoff. Switching agents, providers or sessions does not reset the count.
+- Stop the affected task early if the same blocker recurs without measurable progress or a disagreement cannot be resolved from evidence. Do not repeat an unchanged assignment.
+- If work remains blocked or the two cycles are exhausted with unresolved findings, report the attempts, evidence and open checks. Ask the user for a decision before retrying. Continue unrelated work within scope.
+
 ## Verification
 - Run the narrowest relevant tests first, then broader checks as practical.
 - Report commands actually run and their real outcomes.

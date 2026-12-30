@@ -89,6 +89,12 @@ These examples depend on actual permissions. See [provider setup and fallback ex
 - [Working examples](docs/DEVELOPMENT.md) show what to ask and what to check.
 - [Project context](docs/PROJECT_CONTEXT.md) and [decision log](docs/DECISIONS.md) capture facts and choices for each project.
 
+## How agents avoid loops
+
+Only the coordinator assigns work. Each agent reports back and stops. The coordinator allows up to two rounds of fixes and verification per task and stops sooner if the same issue returns without progress. For example, if a fix leaves the same test failing for the same reason with no new evidence, the coordinator asks you how to proceed.
+
+These [stopping rules](AGENTS.md#loop-prevention) are instructions for agents. The Markdown template cannot interrupt a running session or enforce a runtime limit.
+
 ## Repository layout
 
 | Path | Purpose |

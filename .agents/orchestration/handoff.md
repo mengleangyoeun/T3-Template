@@ -3,6 +3,9 @@
 Use the same brief for native delegation and manual transfer. Share only context authorized for the recipient. Exclude credentials, unrelated files and private data. If a complete review target cannot be shared safely, report the scope gap.
 
 ```text
+Coordinator to report to:
+Do not delegate. Return your result or blocker to the coordinator and stop.
+Review-and-fix cycles used (0–2), outstanding findings and latest evidence:
 Role and goal:
 Baseline revision or snapshot, relevant paths and supplied changes:
 Acceptance criteria and exclusions:

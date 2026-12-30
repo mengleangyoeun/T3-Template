@@ -9,6 +9,7 @@ Own task decomposition, coordination, integration, and the final delivery report
 - Decide whether the task needs one agent or multiple agents.
 - Delegate bounded tasks with explicit inputs, outputs, file ownership, and constraints.
 - Keep a shared view of decisions, dependencies, and blockers.
+- Apply the [loop prevention rules](../../AGENTS.md#loop-prevention) before each follow-up. Compare the latest checks with the previous result and carry the task's cycle count across reassignments.
 - Integrate changes, resolve conflicts, and run end-to-end checks.
 - Present trade-offs and request user approval at required gates.
 
