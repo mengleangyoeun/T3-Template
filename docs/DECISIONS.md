@@ -4,7 +4,7 @@ Add newest decisions at the top.
 
 ## ADR-001 - Capability-based coordination
 
-The active session leads by default. Choose roles by verified access, project policy and task requirements. Keep provider preferences in project context and reassess availability each session.
+The active session starts discovery. Unless the user names a lead, apply the [task-based selection rules](../.agents/orchestration/role-assignment.md) once per task. Choose roles by verified access, project policy and task requirements. Keep provider preferences in project context and reassess availability each session.
 
 ## ADR-002 - Independent review
 

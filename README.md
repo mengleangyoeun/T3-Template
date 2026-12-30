@@ -54,6 +54,8 @@ The numbered prompts are independent. Pick one for the task at hand.
 
 ## How the team works
 
+You can name a lead or let the assistant [choose one for the task](.agents/orchestration/role-assignment.md). For example, if two sessions can edit a bug fix but only one can reproduce the failure and run the tests, that session is the better choice. Small tasks stay with the current session when it can finish them. If your client cannot transfer control, the assistant recommends the switch and explains why.
+
 You decide which providers may receive project data. The coordinator chooses the smallest team that can do the work.
 
 ```mermaid
