@@ -1,12 +1,20 @@
 # T3 Agent Team Template
 
-Run a project with **one coding assistant or a team**. Start with Codex, Claude, Gemini or another capable session in T3 Code. The active session can lead, write code and check its work. Add another session only when it can do something useful, such as independently reviewing a risky change.
+**Start with one coding assistant. Add a team when the work calls for it.**
 
-The template works with Markdown files. It has no package dependencies and does not install providers, launch agents or change global settings.
+[New project](prompts/00-setup-new-project.md) · [Existing project](prompts/00-setup-existing-project.md) · [Examples](docs/EXAMPLES.md) · [Provider guide](docs/PROVIDERS.md)
+
+T3 Agent Team Template gives Codex, Claude, Gemini and other coding assistants a shared playbook. The lead checks which tools and sessions it can use, picks a workflow and assigns roles within your permissions.
+
+The template is Markdown. It requires no packages, installs no providers and launches no agents on its own. Your client controls access and delegation.
 
 ## Quick start
 
-On GitHub, choose **Code → Download ZIP** and extract the archive, or copy the HTTPS URL from **Code** and run `git clone <copied-url>` in your projects directory. Open the resulting folder and confirm you can see this README and `AGENTS.md`.
+[Download the ZIP](https://github.com/mengleangyoeun/T3-Template/archive/refs/heads/main.zip) and extract it, or clone the repository.
+
+```sh
+git clone https://github.com/mengleangyoeun/T3-Template.git
+```
 
 Keep this folder as your master copy. Open a **separate target folder** in T3 Code and choose one setup prompt.
 
@@ -46,7 +54,24 @@ The numbered prompts are independent. Pick one for the task at hand.
 
 ## How the team works
 
-You own approvals and decide which providers may receive project data. The coordinator checks capabilities, assigns work and verifies results. The same rules apply if your provider changes tomorrow.
+You decide which providers may receive project data. The coordinator chooses the smallest team that can do the work.
+
+```mermaid
+flowchart TD
+    Task[Your request] --> Check[Check tools, permissions and project rules]
+    Check --> Need{Need a second session?}
+    Need -->|No| Solo[Work solo and self-review]
+    Need -->|Yes| Route{Authorized delegation available?}
+    Route -->|Yes| Team[Assign roles across one or more providers]
+    Route -->|No| Manual[Prepare a manual handoff]
+    Solo --> Report[Report checks and outstanding work]
+    Team --> Verify[Verify returned work]
+    Manual -->|Results returned| Verify
+    Manual -->|Still waiting| Report
+    Verify --> Report
+```
+
+A self-review leaves any required independent review pending.
 
 | Available setup | Example assignment |
 | --- | --- |
@@ -78,3 +103,7 @@ These examples depend on actual permissions. See [provider setup and fallback ex
 | [global/](global/) | Optional provider preferences for use across projects |
 
 Keep credentials, personal paths, production data and private project details out of the master copy. Customize the files in each target repository.
+
+## Contributing and reuse
+
+See [Contributing](CONTRIBUTING.md) for local validation and pull request guidance. The template is distributed under the [MIT License](LICENSE). Keep the copyright and license notice with copies or substantial portions of the template.

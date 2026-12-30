@@ -19,6 +19,8 @@ and ask for the correct path.
 1. Inspect the target's Git status, existing instructions, documentation,
    project structure and available scripts.
 2. Merge only AGENTS.md, CLAUDE.md, GEMINI.md, .agents/, docs/ and prompts/ into the target root.
+   Preserve the template MIT notice by copying its LICENSE to .agents/T3-Template-LICENSE
+   without overwriting any existing license.
    Merge project instruction pointers without replacing provider-specific rules.
    Record durable team preferences in docs/PROJECT_CONTEXT.md. Keep live
    availability out of the project defaults.

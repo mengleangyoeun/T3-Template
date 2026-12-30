@@ -40,6 +40,7 @@ Inspect existing instructions and local changes first. Merge these paths into th
 
 | Source | Target action |
 | --- | --- |
+| `LICENSE` | Keep the template notice as `.agents/T3-Template-LICENSE`. Leave the application license in place. |
 | `AGENTS.md` | Merge relevant guidance with existing instructions. |
 | `CLAUDE.md` and `GEMINI.md` | Merge the pointers to the shared rules. Preserve existing client-specific instructions. |
 | `.agents/` | Include all roles, workflows and skills. Compare conflicting skill names before replacing anything. |

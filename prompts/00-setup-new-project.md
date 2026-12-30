@@ -37,6 +37,8 @@ Template source
    In the default mode, skip application code and package installation.
 
 4. Merge AGENTS.md, CLAUDE.md, GEMINI.md, .agents/, docs/ and prompts/ from the template.
+   Preserve the template MIT notice by copying its LICENSE to .agents/T3-Template-LICENSE
+   without overwriting any existing license.
    Merge project instruction pointers without replacing provider-specific rules.
    Record durable team preferences in docs/PROJECT_CONTEXT.md.
    Preserve existing content, skip duplicates and report conflicts.
