@@ -1,0 +1,15 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Editor, OS and generated files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.zip
+*.log

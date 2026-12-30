@@ -1,0 +1,57 @@
+# Repository Agent Instructions
+
+## Core principles
+- Understand the existing system before changing it.
+- Clarify ambiguous requirements before implementation.
+- Prefer small, reviewable, testable changes.
+- Preserve existing behavior, routes, data contracts, and assets unless explicitly asked to change them.
+- Use evidence for technical claims and verification results.
+
+## Task sizing and routing
+
+The primary agent owns scope, integration, verification and delivery. Read docs/PROJECT_CONTEXT.md when available. Keep secrets and private data out of prompts, logs, source and reports.
+
+Choose a workflow under .agents/workflows/ and load only relevant roles and skills.
+
+| Work | Workflow | Default approach |
+| --- | --- | --- |
+| Narrow change | small-task.md | One agent implements and checks the diff. |
+| Defect | bug-fix.md | One agent reproduces and fixes it. Compare hypotheses when the cause remains unclear. |
+| Contained feature | feature-development.md | One implementer plus independent review when risk warrants it. |
+| Large feature | feature-development.md | Map interfaces first. Separate architecture, implementation, review and QA where useful. |
+| Review only | code-review.md | Inspect the requested diff read-only. |
+| Release readiness | release.md | Verify the candidate and report a go/no-go decision. |
+
+## Before editing
+1. Read project instructions and relevant documentation.
+2. Inspect Git status and the relevant code.
+3. Establish current behavior and available tests.
+4. Proceed with clear, low-risk work within the request. Ask only about unresolved choices that materially affect the solution.
+5. For substantial, high-risk or uncertain changes, present scope, acceptance criteria, risks, affected files and checks. Obtain approval before implementation if that scope has not already been approved. Revisit approval only for material changes.
+
+## Implementation
+- Follow established project conventions.
+- Avoid unrelated refactors, dependency upgrades, and formatting churn.
+- Keep changes within assigned ownership.
+- Add or update tests where appropriate.
+- Do not overwrite user work.
+
+## Collaboration
+- Prefer Codex for coordination, implementation and QA, and Antigravity for architecture or independent review where available. Respect user choices and session permissions.
+- Verify capabilities and authorization before delegation. Follow .agents/team/team-lead-codex.md for assignment details. Never silently substitute a provider.
+- Assign one writer per file/subsystem.
+- Agree interfaces before parallel implementation.
+- Use isolated worktrees for simultaneous edits or serialize them.
+- Keep reviewers read-only. Supply the actual diff and relevant new files. Evaluate findings against evidence and rerun affected checks after fixes.
+- If native delegation is unavailable, disclose the limitation and offer explicit handoff prompts.
+
+## Verification
+- Run the narrowest relevant tests first, then broader checks as practical.
+- Report commands actually run and their real outcomes.
+- Distinguish confirmed defects, assumptions, and untested areas.
+
+## Approval gates
+Plan approval alone does not authorize external actions. Do not commit, tag, push, deploy, run destructive operations, delete user data, rotate credentials, or modify production resources without explicit owner approval.
+
+## Completion report
+Report the outcome, files changed, actual contributors and their work, commands and results, untested areas and remaining risks. Say when work was solo. Distinguish proposed handoffs from completed reviews. Keep routine reports brief.
